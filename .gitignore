@@ -1,0 +1,44 @@
+# === JUPYTER NOTEBOOK ===
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.nbconvert.ipynb
+*.nbconvert.*
+
+# Кэш и служебные файлы, создаваемые Jupyter
+.jupyter/
+*.jupyterlab-workspace
+*~  # временные копии файлов
+
+# === PYTHON BUILD & CACHE ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+dist/
+build/
+
+# === JSON & TEXT FILES (как просили) ===
+*.json
+*.txt
+*.rtf
+*.csv
+*.tsv
+*.yaml
+*.yml
+*.ini
+*.toml
+*.log
+
+# === SYSTEM / OS ===
+.DS_Store
+Thumbs.db
+
+# === VENV ===
+venv/
+.venv/
+env/
+ENV/
